@@ -1,0 +1,33 @@
+# Ubuntu VPS Setup Scripts
+
+Two minimal shell scripts to harden and prepare a fresh Ubuntu VPS.
+
+## Scripts
+- `initial_setup.sh` – system update, basic tools, UFW firewall (SSH, HTTP, HTTPS)
+- `install_docker_python.sh` – Docker CE and Python3/pip installation
+
+## Usage
+```bash
+chmod +x scripts/*.sh
+sudo ./scripts/initial_setup.sh
+sudo ./scripts/install_docker_python.sh
+
+
+What this demonstrates
+
+- Basic Linux server provisioning
+- Shell scripting fundamentals
+- Firewall configuration with UFW
+- Docker and Python environment setup
+
+Future Improvements
+
+Possible next steps:
+
+- Add "fail2ban"
+- Configure SSH hardening
+- Add automatic security updates
+
+License
+
+This project is licensed under the MIT License. See the "LICENSE" file for details.
